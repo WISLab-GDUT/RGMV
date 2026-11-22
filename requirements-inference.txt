@@ -1,0 +1,12 @@
+torch
+diffusers
+transformers
+peft
+numpy
+Pillow
+safetensors
+huggingface_hub
+accelerate
+omegaconf
+einops
+opencv-python
