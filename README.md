@@ -29,7 +29,18 @@ Model weights are downloaded from their model repositories at runtime, or from t
 - Stable Diffusion 2.1 base: [`Manojb/stable-diffusion-2-1-base`](https://huggingface.co/Manojb/stable-diffusion-2-1-base)
 - MV-Adapter: [`huanngzh/mv-adapter`](https://huggingface.co/huanngzh/mv-adapter), file `mvadapter_i2mv_sd21.safetensors`
 - Normal BAE ControlNet: [`thibaud/controlnet-sd21-normalbae-diffusers`](https://huggingface.co/thibaud/controlnet-sd21-normalbae-diffusers)
-- Stage1 checkpoint: distributed separately from the source code because of its size. Obtain the checkpoint file from the project's model release, then pass its local path to `--stage1-checkpoint`. The release link will be listed here when published.
+- Stage1 checkpoint: [`xiaoyupeng/rgmv2-stage1`](https://huggingface.co/xiaoyupeng/rgmv2-stage1), file `stage1_2.ckpt`
+
+Download the checkpoint:
+
+```bash
+hf download xiaoyupeng/rgmv2-stage1 stage1_2.ckpt --local-dir checkpoints/stage1
+
+Download the checkpoint:
+
+```bash
+hf download xiaoyupeng/rgmv2-stage1 stage1_2.ckpt --local-dir checkpoints/stage1
+```
 
 Review and follow the license and access terms shown on each model card. This repository contains inference code, not model weights.
 
