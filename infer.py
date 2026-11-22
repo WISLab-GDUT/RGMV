@@ -14,7 +14,7 @@ from mvadapter.pipelines.pipeline_mvadapter_i2mv_sd import MVAdapterI2MVSDPipeli
 from mvadapter.pipelines.pipeline_mvadapter_i2mv_controlnet_sd import MVAdapterI2MVControlNetSDPipeline
 from mvadapter.schedulers.scheduling_shift_snr import ShiftSNRScheduler
 from mvadapter.utils.geometry import get_plucker_embeds_from_cameras_ortho
-from mvadapter.utils.mesh_utils import get_orthogonal_camera
+from mvadapter.utils.mesh_utils.camera import get_orthogonal_camera
 
 BASE_MODEL = "Manojb/stable-diffusion-2-1-base"
 ADAPTER = "huanngzh/mv-adapter"
