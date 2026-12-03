@@ -1,0 +1,17 @@
+# Install a CUDA-compatible PyTorch build separately, then:
+# pip install -r requirements.txt -r requirements-training.txt
+pytorch-lightning
+omegaconf
+tensorboard
+scikit-image
+opencv-python
+kornia
+timm
+controlnet-aux
+peft
+transformers
+accelerate
+diffusers
+sentencepiece
+jaxtyping
+typeguard
